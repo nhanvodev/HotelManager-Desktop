@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<DialogPane fx:id="dialogPane" prefHeight="326.0" prefWidth="600.0" style="-fx-background-color: #ffffff;" xmlns="http://javafx.com/javafx/11.0.14-internal" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.hotelmanager.AddController.AddBookingController">
+    <content>
+        <Pane prefHeight="271.0" prefWidth="600.0">
+            <children>
+            <TabPane fx:id="tabpane_booking" prefHeight="291.0" prefWidth="600.0" style="-fx-background-color: ffffff;" tabClosingPolicy="UNAVAILABLE">
+              <tabs>
+                <Tab fx:id="tab_khachhangVL" text="Khách hàng vãng lai">
+                  <content>
+                    <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="250.0" prefWidth="600.0">
+                           <children>
+                              <Label layoutX="14.0" layoutY="14.0" text="Tên Khách Hàng:">
+                                 <font>
+                                    <Font size="13.0" />
+                                 </font>
+                              </Label>
+                              <TextField fx:id="edt_tenkhVL" layoutX="111.0" layoutY="11.0" prefHeight="26.0" prefWidth="190.0" />
+                              <Label layoutX="46.0" layoutY="45.0" text="Cccd:">
+                                 <font>
+                                    <Font size="13.0" />
+                                 </font>
+                              </Label>
+                              <TextField fx:id="edt_cccdVL" layoutX="111.0" layoutY="42.0" prefHeight="26.0" prefWidth="190.0" />
+                              <Label layoutX="314.0" layoutY="14.0" text="Số điện thoại:">
+                                 <font>
+                                    <Font size="13.0" />
+                                 </font></Label>
+                              <TextField fx:id="edt_sdtVL" layoutX="395.0" layoutY="11.0" prefHeight="26.0" prefWidth="190.0" />
+                              <TextField fx:id="edt_diachiVL" layoutX="395.0" layoutY="42.0" prefHeight="26.0" prefWidth="190.0" />
+                              <Label layoutX="332.0" layoutY="45.0" text="Địa chỉ:">
+                                 <font>
+                                    <Font size="13.0" />
+                                 </font>
+                              </Label>
+                              <Label layoutX="28.0" layoutY="96.0" text="Loại phòng:">
+                                 <font>
+                                    <Font size="13.0" />
+                                 </font>
+                              </Label>
+                              <ComboBox fx:id="cbox_loaiphongVL" layoutX="111.0" layoutY="93.0" prefHeight="26.0" prefWidth="190.0" />
+                              <Label layoutX="32.0" layoutY="134.0" text="Số phòng:">
+                                 <font>
+                                    <Font size="13.0" />
+                                 </font>
+                              </Label>
+                              <ComboBox fx:id="cbox_sophongVL" layoutX="111.0" layoutY="131.0" prefHeight="26.0" prefWidth="190.0" />
+                              <Label layoutX="327.0" layoutY="96.0" text="Check In:">
+                                 <font>
+                                    <Font size="13.0" />
+                                 </font>
+                              </Label>
+                              <Label layoutX="323.0" layoutY="134.0" text="Check out:">
+                                 <font>
+                                    <Font size="13.0" />
+                                 </font>
+                              </Label>
+                              <DatePicker fx:id="checkindateVL" layoutX="395.0" layoutY="93.0" prefHeight="26.0" prefWidth="190.0" />
+                              <DatePicker fx:id="checkoutdateVL" layoutX="395.0" layoutY="131.0" prefHeight="26.0" prefWidth="190.0" />
+                              <Label layoutX="28.0" layoutY="183.0" text="Tổng tiền:">
+                                 <font>
+                                    <Font name="System Bold" size="14.0" />
+                                 </font>
+                              </Label>
+                              <Label fx:id="tv_tongtienVL" layoutX="111.0" layoutY="183.0" text="0" textFill="RED">
+                                 <font>
+                                    <Font name="System Bold" size="14.0" />
+                                 </font>
+                              </Label>
+                                  <Button fx:id="btn_confirmVL" layoutX="523.0" layoutY="222.0" mnemonicParsing="false" onAction="#confirmVL" style="-fx-background-color: #0866DA;" text="Confirm" textFill="WHITE">
+                                      <font>
+                                          <Font name="System Bold" size="12.0" />
+                                      </font>
+                                  </Button>
+                                  <Button fx:id="btn_cancelVL" layoutX="463.0" layoutY="222.0" mnemonicParsing="false" onAction="#cancelVL" style="-fx-background-color: #ff0000;" text="Cancel" textFill="WHITE">
+                                      <font>
+                                          <Font name="System Bold" size="12.0" />
+                                      </font>
+                                  </Button>
+                           </children></AnchorPane>
+                  </content>
+                </Tab>
+                <Tab fx:id="tab_khachhangTT" text="Khách hàng thân thiết">
+                  <content>
+                    <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="226.0" prefWidth="600.0">
+                           <children>
+                              <TextField fx:id="edt_cccdTT" layoutX="45.0" layoutY="11.0" />
+                              <Button fx:id="btn_search" layoutX="195.0" layoutY="11.0" mnemonicParsing="false" onAction="#btn_search" text="Tìm" />
+                              <Label layoutX="14.0" layoutY="14.0" text="Cccd:">
+                                 <font>
+                                    <Font size="13.0" />
+                                 </font>
+                              </Label>
+                              <Label layoutX="14.0" layoutY="46.0" text="Tên Khách Hàng:">
+                                 <font>
+                                    <Font size="13.0" />
+                                 </font>
+                              </Label>
+                              <Label fx:id="tv_tenkhTT" layoutX="120.0" layoutY="46.0">
+                                 <font>
+                                    <Font size="13.0" />
+                                 </font>
+                              </Label>
+                              <Label layoutX="307.0" layoutY="46.0" text="Số Điện Thoại:">
+                                 <font>
+                                    <Font size="13.0" />
+                                 </font>
+                              </Label>
+                              <Label fx:id="tv_sdtTT" layoutX="399.0" layoutY="47.0">
+                                 <font>
+                                    <Font size="13.0" />
+                                 </font>
+                              </Label>
+                              <Label layoutX="14.0" layoutY="73.0" text="Địa chỉ:">
+                                 <font>
+                                    <Font size="13.0" />
+                                 </font>
+                              </Label>
+                              <Label fx:id="tv_diachiTT" layoutX="62.0" layoutY="73.0">
+                                 <font>
+                                    <Font size="13.0" />
+                                 </font>
+                              </Label>
+                              <Label layoutX="28.0" layoutY="107.0" text="Loại phòng:">
+                                 <font>
+                                    <Font size="13.0" />
+                                 </font>
+                              </Label>
+                              <ComboBox fx:id="cbox_loaiphongTT" layoutX="111.0" layoutY="103.0" prefHeight="26.0" prefWidth="190.0" />
+                              <Label layoutX="32.0" layoutY="143.0" text="Số phòng:">
+                                 <font>
+                                    <Font size="13.0" />
+                                 </font>
+                              </Label>
+                              <ComboBox fx:id="cbox_sophongTT" layoutX="111.0" layoutY="140.0" prefHeight="26.0" prefWidth="190.0" />
+                              <Label layoutX="323.0" layoutY="106.0" text="Check In:">
+                                 <font>
+                                    <Font size="13.0" />
+                                 </font>
+                              </Label>
+                              <DatePicker fx:id="checkindateTT" layoutX="390.0" layoutY="103.0" prefHeight="26.0" prefWidth="190.0" />
+                              <Label layoutX="321.0" layoutY="144.0" text="Check out:" />
+                              <DatePicker fx:id="checkoutdateTT" layoutX="390.0" layoutY="139.0" prefHeight="26.0" prefWidth="190.0" />
+                              <Label layoutX="28.0" layoutY="198.0" text="Tổng tiền:">
+                                 <font>
+                                    <Font name="System Bold" size="14.0" />
+                                 </font>
+                              </Label>
+                              <Label fx:id="tv_tongtienTT" layoutX="111.0" layoutY="198.0" text="0" textFill="RED">
+                                 <font>
+                                    <Font name="System Bold" size="14.0" />
+                                 </font>
+                              </Label>
+                               <Button fx:id="btn_confirmTT" layoutX="523.0" layoutY="222.0" mnemonicParsing="false" onAction="#confirmTT" style="-fx-background-color: #0866DA;" text="Confirm" textFill="WHITE">
+                                   <font>
+                                       <Font name="System Bold" size="12.0" />
+                                   </font>
+                               </Button>
+                               <Button fx:id="btn_cancelTT" layoutX="463.0" layoutY="222.0" mnemonicParsing="false" onAction="#cancelTT" style="-fx-background-color: #ff0000;" text="Cancel" textFill="WHITE">
+                                   <font>
+                                       <Font name="System Bold" size="12.0" />
+                                   </font>
+                               </Button>
+                           </children></AnchorPane>
+                  </content>
+                </Tab>
+              </tabs>
+            </TabPane>
+            </children>
+        </Pane>
+    </content>
+    <header>
+        <Label alignment="CENTER" text="Đặt Phòng">
+            <font>
+                <Font name="System Bold" size="14.0" />
+            </font>
+            <padding>
+                <Insets top="10.0" />
+            </padding>
+        </Label>
+    </header>
+</DialogPane>

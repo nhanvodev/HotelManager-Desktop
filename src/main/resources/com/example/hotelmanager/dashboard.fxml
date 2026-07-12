@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.chart.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.effect.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.paint.*?>
+<?import javafx.scene.text.*?>
+
+<Pane prefHeight="600.0" prefWidth="900.0" style="-fx-background-color: #F5F5FB;" xmlns="http://javafx.com/javafx/11.0.14-internal" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.hotelmanager.Controller.DashboardController">
+    <children>
+        <Label layoutX="14.0" layoutY="14.0" text="Dashboard List">
+            <font>
+                <Font size="20.0" />
+            </font>
+        </Label>
+        <Pane layoutX="14.0" layoutY="154.0" prefHeight="432.0" prefWidth="870.0" style="-fx-background-color: #ffffff;">
+            <children>
+                <Separator layoutY="35.0" prefHeight="0.0" prefWidth="870.0" />
+                <Label layoutX="14.0" layoutY="10.0" text="Biểu đồ thống kê ">
+                    <font>
+                        <Font name="System Bold" size="12.0" />
+                    </font>
+                </Label>
+            <BarChart fx:id="barChart" layoutX="3.0" layoutY="35.0" prefHeight="394.0" prefWidth="870.0">
+              <xAxis>
+                <CategoryAxis side="BOTTOM" />
+              </xAxis>
+              <yAxis>
+                <NumberAxis side="LEFT" />
+              </yAxis>
+            </BarChart>
+            </children>
+        </Pane>
+        <Pane layoutX="14.0" layoutY="47.0" prefHeight="80.0" prefWidth="210.0" style="-fx-background-color: #17A3B9; -fx-background-radius: 5;">
+            <effect>
+                <DropShadow>
+                    <color>
+                        <Color red="1.0" green="0.885185182094574" blue="0.885185182094574" />
+                    </color>
+                </DropShadow>
+            </effect>
+            <children>
+                <ImageView fitHeight="70.0" fitWidth="80.0" layoutX="133.0" layoutY="7.0" pickOnBounds="true" preserveRatio="true">
+                    <image>
+                        <Image url="@image/bill.gif" />
+                    </image>
+                    <viewport>
+                        <Rectangle2D />
+                    </viewport>
+                </ImageView>
+                <Label layoutX="14.0" layoutY="44.0" text="Tất cả Hóa Đơn">
+                    <font>
+                        <Font size="14.0" />
+                    </font>
+                </Label>
+                <Label fx:id="tv_soluongHD" layoutX="14.0" layoutY="14.0" text="7">
+                    <font>
+                        <Font name="System Bold" size="20.0" />
+                    </font>
+                </Label>
+            </children>
+        </Pane>
+        <Pane layoutX="231.0" layoutY="47.0" prefHeight="80.0" prefWidth="210.0" style="-fx-background-color: #28A646; -fx-background-radius: 5;">
+            <effect>
+                <DropShadow>
+                    <color>
+                        <Color red="1.0" green="0.885185182094574" blue="0.885185182094574" />
+                    </color>
+                </DropShadow>
+            </effect>
+            <children>
+                <ImageView fitHeight="70.0" fitWidth="80.0" layoutX="133.0" layoutY="7.0" pickOnBounds="true" preserveRatio="true">
+                    <image>
+                        <Image url="@image/chart.gif" />
+                    </image>
+                    <viewport>
+                        <Rectangle2D />
+                    </viewport>
+                </ImageView>
+                <Label layoutX="14.0" layoutY="44.0" text="Doanh Thu">
+                    <font>
+                        <Font size="14.0" />
+                    </font>
+                </Label>
+                <Label fx:id="tv_doanhthu" layoutX="14.0" layoutY="14.0" text="7">
+                    <font>
+                        <Font name="System Bold" size="20.0" />
+                    </font>
+                </Label>
+            </children>
+        </Pane>
+        <Pane layoutX="450.0" layoutY="47.0" prefHeight="80.0" prefWidth="210.0" style="-fx-background-color: #FEC007; -fx-background-radius: 5;">
+            <effect>
+                <DropShadow>
+                    <color>
+                        <Color red="1.0" green="0.885185182094574" blue="0.885185182094574" />
+                    </color>
+                </DropShadow>
+            </effect>
+            <children>
+                <ImageView fitHeight="70.0" fitWidth="80.0" layoutX="133.0" layoutY="7.0" pickOnBounds="true" preserveRatio="true">
+                    <image>
+                        <Image url="@image/key.gif" />
+                    </image>
+                    <viewport>
+                        <Rectangle2D />
+                    </viewport>
+                </ImageView>
+                <Label layoutX="14.0" layoutY="44.0" text="Số lượng phòng">
+                    <font>
+                        <Font size="14.0" />
+                    </font>
+                </Label>
+                <Label fx:id="tv_soluongphong" layoutX="14.0" layoutY="14.0" text="7">
+                    <font>
+                        <Font name="System Bold" size="20.0" />
+                    </font>
+                </Label>
+            </children>
+        </Pane>
+        <Pane layoutX="666.0" layoutY="47.0" prefHeight="80.0" prefWidth="210.0" style="-fx-background-color: #DC3543; -fx-background-radius: 5;">
+            <effect>
+                <DropShadow>
+                    <color>
+                        <Color red="1.0" green="0.885185182094574" blue="0.885185182094574" />
+                    </color>
+                </DropShadow>
+            </effect>
+            <children>
+                <ImageView fitHeight="70.0" fitWidth="80.0" layoutX="133.0" layoutY="7.0" pickOnBounds="true" preserveRatio="true">
+                    <image>
+                        <Image url="@image/people.gif" />
+                    </image>
+                    <viewport>
+                        <Rectangle2D />
+                    </viewport>
+                </ImageView>
+                <Label layoutX="14.0" layoutY="44.0" text="Số lượng khách hàng">
+                    <font>
+                        <Font size="14.0" />
+                    </font>
+                </Label>
+                <Label fx:id="tv_soluongKH" layoutX="14.0" layoutY="14.0" text="7">
+                    <font>
+                        <Font name="System Bold" size="20.0" />
+                    </font>
+                </Label>
+            </children>
+        </Pane>
+    </children>
+</Pane>

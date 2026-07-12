@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<VBox prefHeight="200.0" prefWidth="400.0" xmlns="http://javafx.com/javafx/11.0.14-internal" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.hotelmanager.Controller.LoginController">
+   <children>
+      <Pane prefHeight="40.0" prefWidth="200.0" style="-fx-background-color: #17A3B9;">
+         <children>
+            <Label alignment="CENTER" contentDisplay="CENTER" layoutX="14.0" layoutY="10.0" text="Login" textFill="WHITE">
+               <font>
+                  <Font name="System Bold" size="14.0" />
+               </font></Label>
+         </children>
+      </Pane>
+      <Pane prefHeight="160.0" prefWidth="200.0">
+         <children>
+            <Label layoutX="29.0" layoutY="21.0" text="Username">
+               <font>
+                  <Font name="System Bold" size="12.0" />
+               </font>
+            </Label>
+            <Label layoutX="29.0" layoutY="63.0" text="Password">
+               <font>
+                  <Font name="System Bold" size="12.0" />
+               </font>
+            </Label>
+            <TextField fx:id="edt_username" layoutX="104.0" layoutY="17.0" prefHeight="25.0" prefWidth="278.0" />
+            <PasswordField fx:id="edt_password" layoutX="104.0" layoutY="59.0" prefHeight="25.0" prefWidth="278.0" />
+            <Button fx:id="btn_login" layoutX="330.0" layoutY="108.0" mnemonicParsing="false" onAction="#btn_login" style="-fx-background-color: #0866DA;" text="SignIn" textFill="WHITE">
+               <font>
+                  <Font name="System Bold" size="12.0" />
+               </font>
+            </Button>
+         </children>
+      </Pane>
+   </children>
+</VBox>

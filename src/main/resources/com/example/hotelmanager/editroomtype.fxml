@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<DialogPane fx:id="dialogPane" prefHeight="207.0" prefWidth="360.0" style="-fx-background-color: #ffffff;" xmlns="http://javafx.com/javafx/11.0.14-internal" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.hotelmanager.EditController.EditRoomTypeController">
+   <content>
+      <Pane prefHeight="177.0" prefWidth="397.0">
+         <children>
+            <Label layoutX="27.0" layoutY="52.0" text="Loại Phòng:">
+               <font>
+                  <Font size="14.0" />
+               </font>
+            </Label>
+            <TextField fx:id="edt_loaiphong" layoutX="106.0" layoutY="50.0" prefHeight="25.0" prefWidth="240.0" />
+            <Label layoutX="27.0" layoutY="100.0" text="Giá Phòng:">
+               <font>
+                  <Font size="14.0" />
+               </font>
+            </Label>
+            <TextField fx:id="edt_giaphong" layoutX="106.0" layoutY="97.0" prefHeight="25.0" prefWidth="240.0" />
+            <Button fx:id="btn_confirm" layoutX="284.0" layoutY="140.0" mnemonicParsing="false" onAction="#confirm" style="-fx-background-color: #0866DA;" text="Confirm" textFill="WHITE">
+               <font>
+                  <Font name="System Bold" size="12.0" />
+               </font>
+            </Button>
+            <Button fx:id="btn_cancel" layoutX="220.0" layoutY="140.0" mnemonicParsing="false" onAction="#cancel" style="-fx-background-color: #ff0000;" text="Cancel" textFill="WHITE">
+               <font>
+                  <Font name="System Bold" size="12.0" />
+               </font>
+            </Button>
+            <Label layoutX="27.0" layoutY="14.0" text="Mã Loại Phòng:">
+               <font>
+                  <Font size="14.0" />
+               </font>
+            </Label>
+            <Label fx:id="tv_soloaiphong" layoutX="134.0" layoutY="14.0" text="99">
+               <font>
+                  <Font size="14.0" />
+               </font>
+            </Label>
+         </children>
+      </Pane>
+   </content>
+   <header>
+      <Label alignment="CENTER" text="Edit RoomType">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+         <padding>
+            <Insets top="10.0" />
+         </padding>
+      </Label>
+   </header>
+</DialogPane>

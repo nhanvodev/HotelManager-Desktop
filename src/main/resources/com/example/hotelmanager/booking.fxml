@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<Pane prefHeight="600.0" prefWidth="900.0" style="-fx-background-color: #F5F5FB;" xmlns="http://javafx.com/javafx/11.0.14-internal" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.hotelmanager.Controller.BookingController">
+    <children>
+        <Label layoutX="14.0" layoutY="14.0" text="Bookings List ">
+            <font>
+                <Font size="20.0" />
+            </font>
+        </Label>
+        <Button fx:id="btn_add" layoutX="14.0" layoutY="44.0" mnemonicParsing="false" onAction="#btn_add" style="-fx-background-color: #0866DA;" text="+ Add" textFill="WHITE">
+            <font>
+                <Font name="System Bold" size="12.0" />
+            </font></Button>
+        <Pane layoutX="14.0" layoutY="82.0" prefHeight="504.0" prefWidth="870.0" style="-fx-background-color: #ffffff;">
+            <children>
+                <Separator layoutY="35.0" prefHeight="0.0" prefWidth="870.0" />
+                <Label layoutX="14.0" layoutY="10.0" text="Bookings">
+                    <font>
+                        <Font name="System Bold" size="12.0" />
+                    </font>
+                </Label>
+                <TableView fx:id="tableviewhoadon" layoutX="14.0" layoutY="50.0" prefHeight="404.0" prefWidth="840.0">
+                    <columns>
+                        <TableColumn fx:id="mahdcolumn" prefWidth="111.0" text="Mã hóa đơn" />
+                        <TableColumn fx:id="tenkhcolumn" prefWidth="158.0" text="Tên Khách Hàng" />
+                  <TableColumn fx:id="maphongcolumn" prefWidth="81.0" text="Phòng" />
+                  <TableColumn fx:id="checkincolumn" prefWidth="83.0" text="Checkin" />
+                  <TableColumn fx:id="checkoutcolumn" prefWidth="75.0" text="Checkout" />
+                  <TableColumn fx:id="ngaylaphdcolumn" prefWidth="96.0" text="Ngày lập HĐ" />
+                  <TableColumn fx:id="tongtiencolumn" prefWidth="120.0" text="Tổng tiền" />
+                  <TableColumn fx:id="tinhtrangttcolumn" prefWidth="114.0" text="Tình Trạng" />
+                    </columns>
+                </TableView>
+                <Button fx:id="btn_thanhtoan" layoutX="773.0" layoutY="464.0" mnemonicParsing="false" onAction="#btn_thanhtoan" style="-fx-background-color: #059862;" text="Thanh toán" textFill="WHITE">
+                    <font>
+                        <Font name="System Bold" size="12.0" />
+                    </font>
+                </Button>
+                <Button fx:id="btn_cancel" layoutX="14.0" layoutY="464.0" mnemonicParsing="false" onAction="#btn_cancel" style="-fx-background-color: #ff0000;" text="Hủy hóa đơn" textFill="WHITE">
+                    <font>
+                        <Font name="System Bold" size="12.0" />
+                    </font>
+                </Button>
+            <Button fx:id="btn_print" layoutX="687.0" layoutY="464.0" mnemonicParsing="false" onAction="#btn_print" text="In hóa đơn">
+               <font>
+                  <Font name="System Bold" size="12.0" />
+               </font>
+            </Button>
+            <TextField fx:id="edt_hoadon" layoutX="560.0" layoutY="6.0" />
+            <Button fx:id="btn_search" layoutX="709.0" layoutY="6.0" mnemonicParsing="false" onAction="#btn_search" text="Tìm " />
+            <ComboBox fx:id="cbox_boloc" layoutX="776.0" layoutY="6.0" prefHeight="25.0" prefWidth="80.0" promptText="Bộ lọc" />
+            </children>
+        </Pane>
+    </children>
+</Pane>

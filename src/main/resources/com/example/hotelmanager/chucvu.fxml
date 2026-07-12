@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<Pane prefHeight="600.0" prefWidth="900.0" style="-fx-background-color: #F5F5FB;" xmlns="http://javafx.com/javafx/11.0.14-internal" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.hotelmanager.Controller.ChucVuController">
+    <children>
+        <Label layoutX="14.0" layoutY="14.0" text="Chức vụ">
+            <font>
+                <Font size="20.0" />
+            </font>
+        </Label>
+        <Button fx:id="btn_add" layoutX="14.0" layoutY="44.0" mnemonicParsing="false" onAction="#btn_add" style="-fx-background-color: #0866DA;" text="+ Add" textFill="WHITE">
+            <font>
+                <Font name="System Bold" size="12.0" />
+            </font></Button>
+        <Pane layoutX="14.0" layoutY="86.0" prefHeight="505.0" prefWidth="870.0" style="-fx-background-color: #ffffff;">
+            <children>
+                <Separator layoutY="35.0" prefHeight="0.0" prefWidth="870.0" />
+                <Label layoutX="14.0" layoutY="10.0" text="Chức vụ">
+                    <font>
+                        <Font name="System Bold" size="12.0" />
+                    </font>
+                </Label>
+                <TableView fx:id="tableviewchucvu" layoutX="15.0" layoutY="45.0" prefHeight="408.0" prefWidth="840.0">
+                    <columns>
+                        <TableColumn fx:id="macvcolumn" prefWidth="207.0" text="Mã Chức Vụ" />
+                        <TableColumn fx:id="tencvcolumn" prefWidth="368.0" text="Tên Chức Vụ" />
+                        <TableColumn fx:id="sonvcolumn" prefWidth="262.0" text="Số Nhân Viên" />
+                    </columns>
+                </TableView>
+                <Button fx:id="btn_delete" layoutX="802.0" layoutY="465.0" mnemonicParsing="false" onAction="#btn_delete" style="-fx-background-color: #ff0000;" text="Delete" textFill="WHITE">
+                    <font>
+                        <Font name="System Bold" size="12.0" />
+                    </font>
+                </Button>
+                <Button fx:id="btn_edit" layoutX="744.0" layoutY="465.0" mnemonicParsing="false" onAction="#btn_edit" style="-fx-background-color: #0866DA;" text="Edit" textFill="WHITE">
+                    <font>
+                        <Font name="System Bold" size="12.0" />
+                    </font>
+                </Button>
+            </children>
+        </Pane>
+    </children>
+</Pane>
