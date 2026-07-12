@@ -2,7 +2,7 @@
 
 Ứng dụng desktop quản lý khách sạn: quản lý phòng, loại phòng, khách hàng, nhân viên, chức vụ, đặt phòng, phương thức thanh toán và hóa đơn.
 
-![Ảnh màn hình đăng nhập](docs/screenshots/login.png)
+<img width="1101" height="627" alt="Screenshot 2026-07-13 064143" src="https://github.com/user-attachments/assets/085db952-d085-466c-a39d-29b30342330e" />
 
 ## Công nghệ sử dụng
 
@@ -40,6 +40,6 @@ Tài khoản test:
 
 ## Một số màn hình
 
-![Ảnh màn hình dashboard](docs/screenshots/dashboard.png)
+<img width="1097" height="628" alt="Screenshot 2026-07-13 064224" src="https://github.com/user-attachments/assets/4932e52f-4352-4c53-bec8-f8ee52e04acb" />
 
-![Ảnh màn hình quản lý đặt phòng](docs/screenshots/booking.png)
+<img width="1096" height="630" alt="Screenshot 2026-07-13 064322" src="https://github.com/user-attachments/assets/56c86626-88e5-4be2-9de5-8c62cd96b1ed" />
